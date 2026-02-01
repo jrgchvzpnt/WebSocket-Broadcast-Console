@@ -82,7 +82,7 @@
         appendLog('[RECIIVED]', e.data);
     })
 
-    document.getElementById('message-form)').addEventListener('submit', (e) => {
+    document.getElementById('message-form').addEventListener('submit', (e) => {
       e.preventDefault();
 
       if (socket.readyState !== WebSocket.OPEN) {
